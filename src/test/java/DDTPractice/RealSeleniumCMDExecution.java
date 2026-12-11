@@ -27,7 +27,8 @@ package DDTPractice;
 	@Test
 		
 		public void CMDline() throws Throwable {
-		
+		String b=System.getProperty("browser");
+		System.out.println(b);
 		 FileInputStream fis=new FileInputStream("C:\\Users\\Administrator\\OneDrive\\Documents\\commondata.properties");
 		  Properties pobj=new Properties();
 		  pobj.load(fis);
