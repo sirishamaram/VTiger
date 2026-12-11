@@ -66,8 +66,8 @@ public class BaseClass1 {
 	}
 
 	@AfterSuite
-	public void configAS() throws Throwable {
-		dlib.closeConnection();
+	public void configAS() {
+	    System.out.println("===Test Suite Execution Completed===");
 	}
 
 }
