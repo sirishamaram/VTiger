@@ -43,7 +43,7 @@ package DDTPractice;
 		  
 		  FileInputStream fis1=new FileInputStream("C:\\Users\\Administrator\\OneDrive\\Documents\\Multiple.xlsx");
 			Workbook wb=WorkbookFactory.create(fis1);
-			Sheet sh=wb.getSheet("Sheet2");
+			Sheet sh=wb.getSheet("Orgname");
 			Row r=sh.getRow(1);
 			Cell c=r.getCell(2);
 			String OrgName=r.getCell(2).toString()+randomInt;
